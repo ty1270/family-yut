@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://ty1270.github.io/family-yut/sitemap.xml
